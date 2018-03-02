@@ -6,6 +6,7 @@
 - [x] Learn and implement a small gRPC server.
 - [x] Interact with a PostgreSQL server.
 - [x] Implement a Ruby gRPC client for it.
+- [ ] Run the application under a supervisor tree.
 - [ ] Achieve hot-upgrades.
 - [x] Declare internal Typespecs and perform Dialyzer.
 
